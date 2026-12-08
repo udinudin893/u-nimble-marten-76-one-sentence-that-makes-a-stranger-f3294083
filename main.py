@@ -8,8 +8,8 @@ no network access, no randomness -- fully deterministic.
 import os
 
 LINE = (
-    "Somewhere out there, the person who designed your favourite "
-    "jacket is quietly proud that it ended up on you."
+    "You have the exact energy of someone who always finds the "
+    "good parking spot, and I hope today proves it again."
 )
 
 
